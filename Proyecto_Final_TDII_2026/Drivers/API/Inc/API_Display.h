@@ -10,16 +10,17 @@
 
 #include <stdint.h>
 #include <stdbool.h>
-#include "API_Delay.h"   /* bool_t */
+#include "API_Delay.h"
 
-/* Inicializa el controlador del OLED. true si el display responde. */
+
 bool_t displayInit(void);
 
-/* Presenta temperatura, mando (0-100 %) y nombre del modo.
- * Si tempC es TEMP_INVALIDA_C muestra "--.-". Solo redibuja si algo cambio. */
+
+void MX_I2C1_Init(void);
+
 void displayUpdate(float tempC, uint8_t duty, const char *modo);
 
-/* Presenta un mensaje de una linea (maximo 10 caracteres) en letra grande. */
+
 void displayShowMessage(const char *texto);
 
 #endif /* API_INC_API_DISPLAY_H_ */

@@ -1,0 +1,4 @@
+../Drivers/API/Src/API_Ventilador.c:12:6:ventiladorInit	1
+../Drivers/API/Src/API_Ventilador.c:19:6:ventiladorSetDuty	2
+../Drivers/API/Src/API_Ventilador.c:33:9:ventiladorGetDuty	1
+../Drivers/API/Src/API_Ventilador.c:45:6:MX_TIM4_Init	4

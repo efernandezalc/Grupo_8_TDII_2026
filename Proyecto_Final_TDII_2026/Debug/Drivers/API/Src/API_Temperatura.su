@@ -1,0 +1,6 @@
+../Drivers/API/Src/API_Temperatura.c:18:8:temperaturaInit	16	static
+../Drivers/API/Src/API_Temperatura.c:24:8:temperaturaRead	32	static
+../Drivers/API/Src/API_Temperatura.c:51:15:leerRaw	16	static
+../Drivers/API/Src/API_Temperatura.c:66:14:adcToCelsius	24	static
+../Drivers/API/Src/API_Temperatura.c:72:15:lecturaEnRango	16	static
+../Drivers/API/Src/API_Temperatura.c:84:7:MX_ADC1_Init	24	static

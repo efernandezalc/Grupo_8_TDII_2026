@@ -40,6 +40,8 @@ void bluetoothUpdate(void);
 
 bool_t bluetoothGetCommand(bt_cmd_t *cmd);
 
+void MX_USART2_UART_Init(void);
+
 
 void bluetoothSendStatus(float tempC, uint8_t duty, const char *modo);
 

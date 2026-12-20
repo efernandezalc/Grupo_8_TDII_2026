@@ -1,0 +1,4 @@
+../Drivers/API/Src/API_App.c:34:6:appInit	2
+../Drivers/API/Src/API_App.c:49:6:appUpdate	14
+../Drivers/API/Src/API_App.c:111:13:aplicarLeds	2
+../Drivers/API/Src/API_App.c:122:13:procesarBluetooth	9

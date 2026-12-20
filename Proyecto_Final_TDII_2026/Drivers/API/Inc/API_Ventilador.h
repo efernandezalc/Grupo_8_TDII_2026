@@ -11,6 +11,7 @@
 
 #include <stdint.h>
 
+void MX_TIM4_Init(void);
 
 void ventiladorInit(void);
 

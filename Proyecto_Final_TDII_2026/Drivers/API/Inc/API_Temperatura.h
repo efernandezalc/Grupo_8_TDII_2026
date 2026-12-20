@@ -18,7 +18,7 @@
 #define TEMP_INVALIDA_C   (-1000.0f)
 
 /* Exported functions prototypes ********************************************/
-
+void MX_ADC1_Init(void);
 
 bool_t temperaturaInit(void);
 

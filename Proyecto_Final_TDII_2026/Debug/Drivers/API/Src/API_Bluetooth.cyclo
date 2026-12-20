@@ -1,0 +1,15 @@
+../Drivers/API/Src/API_Bluetooth.c:51:6:bluetoothInit	1
+../Drivers/API/Src/API_Bluetooth.c:63:6:bluetoothUpdate	9
+../Drivers/API/Src/API_Bluetooth.c:94:8:bluetoothGetCommand	3
+../Drivers/API/Src/API_Bluetooth.c:104:6:bluetoothSendStatus	5
+../Drivers/API/Src/API_Bluetooth.c:118:6:bluetoothSendReply	2
+../Drivers/API/Src/API_Bluetooth.c:128:6:HAL_UART_RxCpltCallback	3
+../Drivers/API/Src/API_Bluetooth.c:140:6:HAL_UART_TxCpltCallback	2
+../Drivers/API/Src/API_Bluetooth.c:147:6:HAL_UART_ErrorCallback	2
+../Drivers/API/Src/API_Bluetooth.c:157:15:rxPop	2
+../Drivers/API/Src/API_Bluetooth.c:167:13:txEncolar	3
+../Drivers/API/Src/API_Bluetooth.c:179:13:txEnviarPendiente	6
+../Drivers/API/Src/API_Bluetooth.c:198:15:procesarLinea	22
+../Drivers/API/Src/API_Bluetooth.c:256:14:siguienteToken	8
+../Drivers/API/Src/API_Bluetooth.c:278:15:parsearNumero	13
+../Drivers/API/Src/API_Bluetooth.c:325:6:MX_USART2_UART_Init	2

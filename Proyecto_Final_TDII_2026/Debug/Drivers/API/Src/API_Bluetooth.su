@@ -1,0 +1,15 @@
+../Drivers/API/Src/API_Bluetooth.c:51:6:bluetoothInit	8	static
+../Drivers/API/Src/API_Bluetooth.c:63:6:bluetoothUpdate	24	static
+../Drivers/API/Src/API_Bluetooth.c:94:8:bluetoothGetCommand	16	static
+../Drivers/API/Src/API_Bluetooth.c:104:6:bluetoothSendStatus	104	static
+../Drivers/API/Src/API_Bluetooth.c:118:6:bluetoothSendReply	16	static
+../Drivers/API/Src/API_Bluetooth.c:128:6:HAL_UART_RxCpltCallback	24	static
+../Drivers/API/Src/API_Bluetooth.c:140:6:HAL_UART_TxCpltCallback	16	static
+../Drivers/API/Src/API_Bluetooth.c:147:6:HAL_UART_ErrorCallback	24	static
+../Drivers/API/Src/API_Bluetooth.c:157:15:rxPop	16	static
+../Drivers/API/Src/API_Bluetooth.c:167:13:txEncolar	24	static
+../Drivers/API/Src/API_Bluetooth.c:179:13:txEnviarPendiente	16	static
+../Drivers/API/Src/API_Bluetooth.c:198:15:procesarLinea	88	static
+../Drivers/API/Src/API_Bluetooth.c:256:14:siguienteToken	24	static
+../Drivers/API/Src/API_Bluetooth.c:278:15:parsearNumero	32	static
+../Drivers/API/Src/API_Bluetooth.c:325:6:MX_USART2_UART_Init	8	static

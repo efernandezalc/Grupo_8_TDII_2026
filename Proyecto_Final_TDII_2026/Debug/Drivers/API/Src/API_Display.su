@@ -1,0 +1,12 @@
+../Drivers/API/Src/API_Display.c:92:8:displayInit	8	static
+../Drivers/API/Src/API_Display.c:112:6:displayUpdate	72	static
+../Drivers/API/Src/API_Display.c:141:6:displayShowMessage	32	static
+../Drivers/API/Src/API_Display.c:165:15:enviarComandos	32	static
+../Drivers/API/Src/API_Display.c:171:15:volcarPantalla	24	static
+../Drivers/API/Src/API_Display.c:181:13:limpiarPantalla	8	static
+../Drivers/API/Src/API_Display.c:186:13:setPixel	16	static
+../Drivers/API/Src/API_Display.c:194:13:rellenar	32	static
+../Drivers/API/Src/API_Display.c:203:13:dibujarCaracter	48	static
+../Drivers/API/Src/API_Display.c:224:13:dibujarTexto	24	static
+../Drivers/API/Src/API_Display.c:234:13:formatearTemp	40	static
+../Drivers/API/Src/API_Display.c:253:6:MX_I2C1_Init	8	static
